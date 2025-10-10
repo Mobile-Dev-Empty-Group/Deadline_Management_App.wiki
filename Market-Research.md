@@ -1,4 +1,4 @@
-# 📊 Nghiên cứu thị trường: Ứng dụng quản lý deadline
+# Nghiên cứu thị trường: Ứng dụng quản lý deadline
 
 ## 1. Ứng dụng mẫu & phân tích
 
