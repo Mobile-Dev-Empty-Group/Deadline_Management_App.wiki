@@ -1,5 +1,3 @@
-![Canvas](./canvas.png)
-
 ## Tính năng MVP
 
 ### Tạo & Quản lý Deadline (Task)
@@ -40,6 +38,4 @@
 | 4) Theo dõi tiến độ      | TB–Cao               | TB                | Checklist, % completion                       |
 | 5) Quick Add (NLU nhẹ)      | TB                    | TB–Cao           | Parse text tự nhiên, regex trước, NLU sau |
 
-## **ser Flow cho tính năng reminder and snooze**
 
-![Flow](./Flow.png)
