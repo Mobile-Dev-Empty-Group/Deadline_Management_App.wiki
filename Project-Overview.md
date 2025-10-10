@@ -1,4 +1,4 @@
-# 🏠 Tổng quan dự án
+# Tổng quan dự án
 ## Tên dự án
 - Ứng dụng quản lý deadline (**DineLex App**)
 
